@@ -1,5 +1,7 @@
 # QMK for 8051 Keyboards
 
+uses smk eyooso z11 layout cuz im a lazy ass
+
 This is an unofficial fork of [QMK](https://github.com/qmk/qmk_firmware) targeting keyboards built around 8051 microcontrollers, compiled with [SDCC](https://sdcc.sourceforge.net/). It currently supports Redragon keyboards using Evision MCUs from the WCH CH555 family (VS11K28A and VS11K33A) or the Sinowealth SH68F90A, including 2.4 GHz and Bluetooth modes on wireless models.
 
 _Use this software at your own risk. Flashing custom firmware can render your hardware inoperable if interrupted or used on an incompatible device._
